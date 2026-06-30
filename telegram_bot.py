@@ -6,7 +6,7 @@ import os
 def alert(message):
 
 
-    url=f"https://api.telegram.org/bot{os.getenv('8655358418:AAETX7XcNsOMJcQT9OUZabXiXuu7GTjvK88')}/sendMessage"
+    url=f"https://api.telegram.org/bot{os.getenv('TOKEN_TELEGRAM')}/sendMessage"
 
 
     requests.post(

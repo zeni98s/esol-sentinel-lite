@@ -1,0 +1,10 @@
+esol-sentinel-lite
+
+🐳 Docker
+🐍 Python
+🔎 OSINT Collector
+🚨 Telegram Alert
+
+README
+Dockerfile
+docker-compose.yml

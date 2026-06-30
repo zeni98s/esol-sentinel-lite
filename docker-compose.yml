@@ -12,9 +12,9 @@ services:
     environment:
 
       TELEGRAM_TOKEN:
-        ${8655358418:AAETX7XcNsOMJcQT9OUZabXiXuu7GTjvK88}
+        ${TELEGRAMTOKEN}
 
       TELEGRAM_CHAT:
-        ${7740440755}
+        ${CHATID}
 
     restart: always
